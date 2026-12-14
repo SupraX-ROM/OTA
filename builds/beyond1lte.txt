@@ -1,0 +1,11 @@
+Supra X 1.0 (2026-12-14) — Galaxy S10 (beyond1lte)
+
+- Added ColorOS-style Control Center edit mode (add, remove, and reposition modules with live spring reflow)
+- Enlarged Brightness & Volume vertical capsules with instant hardware brightness tracking
+- Updated active Control Center tiles to crisp white-on-black design language
+- Added Airplane Mode takeoff-and-return animation and fixed Wi-Fi state toggle
+- Forced Themed Icons (beta) ON by default on boot
+- Added ColorOS-inspired home screen unlock transition
+- Rebranded System Updater to Supra X 1.0 with built-in release notes
+- Removed unnecessary preinstalled bloat apps
+- Added About Supra X & Credits for Jake, Evolution X, and LineageOS
