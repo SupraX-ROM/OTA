@@ -1,15 +1,15 @@
 {
   "response": [
     {
-      "maintainer": "aero",
+      "maintainer": "jake",
       "oem": "Samsung",
       "device": "beyond1lte",
-      "filename": "SupraX-16.0-20261213-beyond1lte-1.0-Unofficial.zip",
-      "download": "https://shorter-diverse-net-rolled.trycloudflare.com/SupraX-16.0-20261213-beyond1lte-1.0-Unofficial.zip",
-      "timestamp": 1797186291,
-      "md5": "d311142f57512da2075804333893a90d",
-      "sha256": "3fdad14bab3e2b5be89ff0fe8c681ec00d1b0058ceedd1be4e5f596314a023f1",
-      "size": 2972494911,
+      "filename": "SupraX-16.0-20261214-beyond1lte-1.0-Unofficial.zip",
+      "download": "https://YOUR_TUNNEL_https://trycloudflare.com{NAME}",
+      "timestamp": 1797261431,
+      "md5": "a29960bc07f752fa62de4432343600da",
+      "sha256": "be7ac67c22d8ddf5d1f9a5a5338f4db8b12e62d707356c90b7e104f20f857f7f",
+      "size": 2920564498,
       "version": "16.0",
       "buildtype": "Unofficial",
       "forum": "",
